@@ -1,0 +1,530 @@
+[
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "DefaultSaveDataTitle",
+    "en": "Alice: Madness Returns™",
+    "prev_zh": "",
+    "new_zh": "爱丽丝：疯狂回归™"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "DefaultSaveDataSubtitle",
+    "en": "Saved Game Data",
+    "prev_zh": "",
+    "new_zh": "游戏存档数据"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "DefaultSaveDataDetail",
+    "en": "Saved Game Data",
+    "prev_zh": "",
+    "new_zh": "游戏存档数据"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "CheckpointDataTitle",
+    "en": "Alice: Madness Returns™",
+    "prev_zh": "",
+    "new_zh": "爱丽丝：疯狂回归™"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "CheckpointDataSubtitle",
+    "en": "Checkpoint Data",
+    "prev_zh": "",
+    "new_zh": "检查点数据"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "CheckpointDataDetail",
+    "en": "Last saved checkpoint of game progress",
+    "prev_zh": "",
+    "new_zh": "上次保存的游戏进度检查点"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "PersistentDataTitle",
+    "en": "Alice: Madness Returns™",
+    "prev_zh": "",
+    "new_zh": "爱丽丝：疯狂回归™"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "PersistentDataSubtitle",
+    "en": "Persistent Data",
+    "prev_zh": "",
+    "new_zh": "常驻数据"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "PersistentDataDetail",
+    "en": "Saved persistent game data",
+    "prev_zh": "",
+    "new_zh": "已保存的游戏常驻数据"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "ConfigDataTitle",
+    "en": "Alice: Madness Returns™",
+    "prev_zh": "",
+    "new_zh": "爱丽丝：疯狂回归™"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "ConfigDataSubtitle",
+    "en": "Configuration Data",
+    "prev_zh": "",
+    "new_zh": "设置数据"
+  },
+  {
+    "file": "PS3.int",
+    "section": "General",
+    "key": "ConfigDataDetail",
+    "en": "Saved configuration data",
+    "prev_zh": "",
+    "new_zh": "已保存的设置数据"
+  },
+  {
+    "file": "Subtitles.int",
+    "section": "Subtitles",
+    "key": "MovieIsPaused",
+    "en": "PAUSED",
+    "prev_zh": "",
+    "new_zh": "已暂停"
+  },
+  {
+    "file": "AliceGame.int",
+    "section": "ERRORS",
+    "key": "LoginErrorGuest",
+    "en": "You must sign-in to a non-guest account to play this game.",
+    "prev_zh": "你必须用访客账户才能进行游戏.",
+    "new_zh": "你必须登录非访客账户才能进行游戏。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "Tut_DoubleJump",
+    "en": "Press %JUMPICON% again while jumping to [style3]Twirl[/style3]",
+    "prev_zh": "当跳跃至 [style3]漩涡[/style3]时按下 %JUMPICON%",
+    "new_zh": "跳跃途中再次按下 %JUMPICON% 进行[style3]空中旋跃[/style3]"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "Tut_Block",
+    "en": "While [style3]Focused[/style3], press %BLOCKICON% to [style3]Block[/style3]",
+    "prev_zh": "当 [style3]锁定后[/style3], 按下 %格挡ICON% 完成[style3]格挡[/style3]",
+    "new_zh": "处于[style3]锁定[/style3]状态时，按下 %BLOCKICON% 进行[style3]格挡[/style3]"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "Tut_Aiming_xbox",
+    "en": "Click %CLICKRSICON% to enter [style3]Aiming Mode[/style3]",
+    "prev_zh": "点击 %CLICKRSICON% 进入 [style3]瞄准模式[/style3]",
+    "new_zh": "按下 %CLICKRSICON% 进入[style3]瞄准模式[/style3]"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "Tut_AimingSnout_xbox",
+    "en": "Click %CLICKRSICON% to toggle [style3]Aiming Mode[/style3], then locate the [style5]Snout[/style5] using %CAMERAICON%",
+    "prev_zh": "点击 %CLICKRSICON% 开启 [style3]瞄准模式[/style3], 然后使用%CAMERAICON% 找到[style5]猪鼻子[/style5]",
+    "new_zh": "按下 %CLICKRSICON% 切换[style3]瞄准模式[/style3]，然后使用 %CAMERAICON% 寻找[style5]猪鼻[/style5]"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "Tut_Hysteria_xbox",
+    "en": "Click %CLICKLSICON% when your health is low to enter [style3]Hysteria[/style3]",
+    "prev_zh": "当生命值较低时点击 %CLICKLSICON% 进入 [style3]歇斯底里模式[/style3]",
+    "new_zh": "生命值较低时，按下 %CLICKLSICON% 进入[style3]歇斯底里模式[/style3]"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "Tut_Inspect_xbox",
+    "en": "Click %CLICKRSICON% to enter First Person Camera Mode",
+    "prev_zh": "点击 %CLICKRSICON% 进入第一人称模式",
+    "new_zh": "按下 %CLICKRSICON% 进入第一人称视角模式"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_AutoSave",
+    "en": "Warning: This game supports autosave. Do not power off the system when this icon appears.",
+    "prev_zh": "警告: 游戏支持自动保存功能. 该图标出现时不要关闭系统.",
+    "new_zh": "警告：本游戏支持自动保存功能。此图标出现时请勿关闭主机电源。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_AutoSavePS3",
+    "en": "Warning: This game supports autosave. Do not power off the system when this icon appears.",
+    "prev_zh": "警告: 游戏支持自动保存功能. 该图标出现时不要关闭系统.",
+    "new_zh": "警告：本游戏支持自动保存功能。此图标出现时请勿关闭主机电源。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_PressStart",
+    "en": "Press START button",
+    "prev_zh": "按下 START 按钮",
+    "new_zh": "请按 START 键"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Configuration",
+    "en": "Configuration",
+    "prev_zh": "配置",
+    "new_zh": "设置"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Back",
+    "en": "Back",
+    "prev_zh": "退后",
+    "new_zh": "返回"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Prev",
+    "en": "Previous",
+    "prev_zh": "前一页",
+    "new_zh": "上一页"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Next",
+    "en": "Next",
+    "prev_zh": "后一页",
+    "new_zh": "下一页"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_ExitGame",
+    "en": "Exit Game",
+    "prev_zh": "离开游戏",
+    "new_zh": "退出游戏"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_DLC_Alice1_Authenticated",
+    "en": "Play American Mcgee’s Alice",
+    "prev_zh": "进行 American Mcgee 的《爱丽丝》游戏",
+    "new_zh": "游玩《爱丽丝梦游魔境》"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Medium",
+    "en": "NORMAL",
+    "prev_zh": "中等",
+    "new_zh": "普通"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_InvertY",
+    "en": "Invert Vertical Look",
+    "prev_zh": "翻转垂直镜头",
+    "new_zh": "反转垂直视角"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_ToggleFocus",
+    "en": "Toggle Focus",
+    "prev_zh": "开启锁定",
+    "new_zh": "切换锁定模式"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Mouse",
+    "en": "Camera",
+    "prev_zh": "镜头",
+    "new_zh": "视角"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Type1",
+    "en": "Type 1",
+    "prev_zh": "型号 1",
+    "new_zh": "方案 1"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Type2",
+    "en": "Type 2",
+    "prev_zh": "型号 2",
+    "new_zh": "方案 2"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Group1",
+    "en": "Group 1",
+    "prev_zh": "群组 1",
+    "new_zh": "组合 1"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Group2",
+    "en": "Group 2",
+    "prev_zh": "群组 2",
+    "new_zh": "组合 2"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_WeaponArming",
+    "en": "Weapon Arming",
+    "prev_zh": "武器瞄准",
+    "new_zh": "装备武器"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Movement_Control",
+    "en": "Move:Movement \nClick:Hysteria",
+    "prev_zh": "移动:移动 \nClick:歇斯底里模式",
+    "new_zh": "推动：移动\n按下：歇斯底里模式"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Movement_Control_ps3",
+    "en": "Move:Movement \nPress:Hysteria",
+    "prev_zh": "移动:移动 \nClick:歇斯底里模式",
+    "new_zh": "推动：移动\n按下：歇斯底里模式"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Camera",
+    "en": "Move: Camera \nClick: Aiming Mode",
+    "prev_zh": "移动: 镜头 \nClick: 瞄准模式",
+    "new_zh": "推动：调整视角\n按下：瞄准模式"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Camera_ps3",
+    "en": "Move:Camera \nPress:Aiming Mode",
+    "prev_zh": "移动:镜头 \nClick:瞄准模式",
+    "new_zh": "推动：调整视角\n按下：瞄准模式"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_DeleteGameData",
+    "en": "Delete Save Data",
+    "prev_zh": "选择保存资料",
+    "new_zh": "删除存档数据"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_DeleteGameDataConfirm",
+    "en": "This will delete your Saved Data",
+    "prev_zh": "将删除已保存的资料",
+    "new_zh": "此操作将删除已保存的存档数据"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_WeaponUpgradeHint",
+    "en": "The Hobby Horse with its incredible power can knockback and knockdown even the heaviest of enemies. Press A to Upgrade.",
+    "prev_zh": "小独角锤锤凭借强大的力量可以击退甚至击倒最强大的敌人. 按下 A 进行升级.",
+    "new_zh": "小独角锤锤凭借强大的力量可以击退甚至击倒最强大的敌人。按下确认键进行升级。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_PageLeft",
+    "en": "Page Left",
+    "prev_zh": "向左",
+    "new_zh": "上一页"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_PageRight",
+    "en": "Page Right",
+    "prev_zh": "向右",
+    "new_zh": "下一页"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_ReturnToGame",
+    "en": "Return To Game",
+    "prev_zh": "回到游戏",
+    "new_zh": "返回游戏"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_TableOfContent",
+    "en": "Table Of Content",
+    "prev_zh": "档案库",
+    "new_zh": "目录"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Pan",
+    "en": "Pan",
+    "prev_zh": "镜头摇动",
+    "new_zh": "平移"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_PageLeft",
+    "en": "Page Left",
+    "prev_zh": "向左",
+    "new_zh": "上一页"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_PageRight",
+    "en": "Page Right",
+    "prev_zh": "向右",
+    "new_zh": "下一页"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_ReturnToGame",
+    "en": "Return to game",
+    "prev_zh": "回到游戏",
+    "new_zh": "返回游戏"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_TableOfContents",
+    "en": "Table of contents",
+    "prev_zh": "档案库",
+    "new_zh": "目录"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Profile_Blank",
+    "en": "Name must contain at least 1 character, please choose a different name.",
+    "prev_zh": "名字至少有1个字节, 请选择另一名称.",
+    "new_zh": "名称至少需包含 1 个字符，请重新输入。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "LDN_INT_1_1",
+    "en": "My stories to the children bear strange fruit. Their drawings expose pieces of my mind.",
+    "prev_zh": "我对孩子们讲的故事和歌曲 <strange fruit> 风格类似. 她们画的画折射出我的内心世界.",
+    "new_zh": "我对孩子们讲的故事和歌曲《奇异之果》风格类似. 她们画的画折射出我的内心世界."
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "LDN_INT_1_3",
+    "en": "The “Illustrated News\" feeds an insatiable appetite for domestic mayhem and industrial disaster. “Fire at match factory. Six girls missing\" Is there anything more predictable? The world’s gone quite mad.",
+    "prev_zh": "\"带插图的新闻\" 永远充斥着无休止的国内重伤案件和工业灾难. \"火柴厂大火, 六名少女失踪\" 难道就没有可以预知的事情了吗? 这个世界真是疯了.",
+    "new_zh": "《画报新闻》永远充斥着无休止的国内重伤案件和工业灾难. “火柴厂大火, 六名少女失踪” 难道就没有可以预知的事情了吗? 这个世界真是疯了."
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "WND_PoI_2_8",
+    "en": "“Jonah and Whale\" always seemed a biblical tall tale to me. Now, I’m not so sure. I have a “fish story\" of my own, and it’s nothing but the truth.",
+    "prev_zh": "\"乔那和鲸鱼\" 对于我来说永远是一个神圣的寓言故事. 现在我也不肯定. 我有自己的 \"鱼故事\" , 没什么特别的就是真实.",
+    "new_zh": "《约拿与鲸鱼》对于我来说永远是一个神圣的寓言故事. 现在我也不肯定. 我有自己的“鱼故事”, 没什么特别的就是真实."
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_CH_tap",
+    "en": "Click",
+    "prev_zh": "点击",
+    "new_zh": "按下"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Chalkboard_BlockUmbrella_1",
+    "en": "Press %BLOCKICON% while [style3]Focused[/style3] to [style3]Block[/style3] with Alice's [style5]Umbrella[/style5].",
+    "prev_zh": "按下 %BLOCKICON% 当 [style3]锁定后[/style3] 来 [style3]格挡[/style3] 用爱丽丝的 [style5]雨伞[/style5].",
+    "new_zh": "处于[style3]锁定[/style3]状态时，按下 %BLOCKICON% 可用爱丽丝的[style5]雨伞[/style5]进行[style3]格挡[/style3]。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Chalkboard_BlockUmbrella_1_xbox",
+    "en": "Press %JUMPICON% while [style3]Focused[/style3] to [style3]Block[/style3] with Alice's [style5]Umbrella[/style5].",
+    "prev_zh": "按下 %JUMPICON% 当 [style3]锁定后[/style3] 来 [style3]格挡[/style3] 用爱丽丝的 [style5]雨伞[/style5].",
+    "new_zh": "处于[style3]锁定[/style3]状态时，按下 %JUMPICON% 可用爱丽丝的[style5]雨伞[/style5]进行[style3]格挡[/style3]。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Chalkboard_BlockUmbrella_1_ps3",
+    "en": "Press %JUMPICON% while [style3]Focused[/style3] to [style3]Block[/style3] with Alice's [style5]Umbrella[/style5].",
+    "prev_zh": "按下 %JUMPICON% 当 [style3]锁定后[/style3] 来 [style3]格挡[/style3] 用爱丽丝的 [style5]雨伞[/style5].",
+    "new_zh": "处于[style3]锁定[/style3]状态时，按下 %JUMPICON% 可用爱丽丝的[style5]雨伞[/style5]进行[style3]格挡[/style3]。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Chalkboard_ChessPuzzel_5",
+    "en": "[style5]Chess Puzzles[/style5] must be completed within the displayed move limit.",
+    "prev_zh": "[style5]象棋谜题[/style5] 并须在限定步骤内完成.",
+    "new_zh": "[style5]国际象棋谜题[/style5]必须在显示的步数限制内完成。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_Chalkboard_ClockBombBreakableWall_1",
+    "en": "Some walls and floors are weak and can be destroyed.",
+    "prev_zh": "部分不那么坚固的墙个地面可以被摧毁.",
+    "new_zh": "部分脆弱的墙壁和地面可以被摧毁。"
+  },
+  {
+    "file": "GFxUI.int",
+    "section": "Global",
+    "key": "FlashUI_ExtraContent_CreditsDescription",
+    "en": "View game Credits",
+    "prev_zh": "浏览 =制作人员名单",
+    "new_zh": "浏览制作人员名单"
+  },
+  {
+    "file": "Subtitles.int",
+    "section": "Subtitles",
+    "key": "1_M_8_DrWilson_01",
+    "en": " \"Flight or fight\" implies a permanent choice. But \"flight\" often just means putting off the fight to another day. Choose your battles wisely, Alice.",
+    "prev_zh": "\"要么逃, 要么战\" 是一个永恒的选择题. 但 \"逃\" 通常仅意味着将战斗拖延到别的哪一天. 做出选择吧, 爱丽丝.",
+    "new_zh": "“要么逃, 要么战”是一个永恒的选择题. 但“逃”通常仅意味着将战斗拖延到别的哪一天. 做出选择吧, 爱丽丝."
+  }
+]

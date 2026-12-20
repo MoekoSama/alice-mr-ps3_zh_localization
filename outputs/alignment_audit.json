@@ -1,0 +1,665 @@
+{
+  "int_counts": {
+    "system_preserved": 410,
+    "manual_ps3": 13,
+    "exact": 1590,
+    "unchanged_same_in_pc": 323,
+    "exact_fixed": 10
+  },
+  "voice_instances": {
+    "exact": 669,
+    "manual": 2,
+    "fuzzy": 1
+  },
+  "source_mismatches": [],
+  "ps3_time_mismatches": [],
+  "control_mismatches": [],
+  "pc_edits": [
+    {
+      "id": "coalesced/GFxUI.int/Global/Tut_Block",
+      "pc": "当 [style3]锁定后[/style3], 按下 %格挡ICON% 完成[style3]格挡[/style3]",
+      "zh": "当 [style3]锁定后[/style3], 按下 %BLOCKICON% 完成[style3]格挡[/style3]"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_Movement_Control",
+      "pc": "移动:移动 \\nClick:歇斯底里模式",
+      "zh": "移动:移动 \n按下:歇斯底里模式"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_Movement_Control_ps3",
+      "pc": "移动:移动 \\nClick:歇斯底里模式",
+      "zh": "移动:移动 \n按下:歇斯底里模式"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_Camera",
+      "pc": "移动: 镜头 \\nClick: 瞄准模式",
+      "zh": "移动: 镜头 \n按下: 瞄准模式"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_Camera_ps3",
+      "pc": "移动:镜头 \\nClick:瞄准模式",
+      "zh": "移动:镜头 \n按下:瞄准模式"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgradeHint",
+      "pc": "\"小独角锤锤凭借强大的力量可以击退甚至击倒最强大的敌人. 按下 A 进行升级\" .",
+      "zh": "小独角锤锤凭借强大的力量可以击退甚至击倒最强大的敌人. 按下确认键进行升级."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_FirstPopup",
+      "pc": "\"你的生死取决于这条信息 - 相信我! 收集这些 \"珍珠白\" 可以让你战无不胜. 这些东西对我的盟友很有用, 而你可以让你的武器更强力\"",
+      "zh": "你的生死取决于这条信息 - 相信我! 收集这些 \"珍珠白\" 可以让你战无不胜. 这些东西对我的盟友很有用, 而你可以让你的武器更强力"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_FirstHint",
+      "pc": "\"当你找到足够多的牙齿后, 我会拿这些牙齿升级你的武器. 你想升级掉脑袋切切还是黑胡椒射射? \"",
+      "zh": "当你找到足够多的牙齿后, 我会拿这些牙齿升级你的武器. 你想升级掉脑袋切切还是黑胡椒射射?"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_EnoughTeeth0",
+      "pc": "\"快速而且强力的掉脑袋切切是你最可靠的武器. \"",
+      "zh": "快速而且强力的掉脑袋切切是你最可靠的武器."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_EnoughTeeth1",
+      "pc": "\"黑胡椒射射可以让敌人不停地打喷嚏. \"",
+      "zh": "黑胡椒射射可以让敌人不停地打喷嚏."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_EnoughTeeth2",
+      "pc": "\"小独角锤锤凭借强大的力量可以击退甚至击倒最强大的敌人. \"",
+      "zh": "小独角锤锤凭借强大的力量可以击退甚至击倒最强大的敌人."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_EnoughTeeth3",
+      "pc": "\"由疯狂帽商制造, 大茶壶炸炸射出的炸弹可以形成大范围的滚烫茶雾. \"",
+      "zh": "由疯狂帽商制造, 大茶壶炸炸射出的炸弹可以形成大范围的滚烫茶雾."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_NotEnoughTeeth0",
+      "pc": "\"你没有足够的牙齿升级你的掉脑袋切切\"",
+      "zh": "你没有足够的牙齿升级你的掉脑袋切切"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_NotEnoughTeeth1",
+      "pc": "\"你没有足够的牙齿升级你的黑胡椒射射\"",
+      "zh": "你没有足够的牙齿升级你的黑胡椒射射"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_NotEnoughTeeth2",
+      "pc": "\"你没有足够的牙齿升级你的小独角锤锤\"",
+      "zh": "你没有足够的牙齿升级你的小独角锤锤"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_NotEnoughTeeth3",
+      "pc": "\"你没有足够的牙齿升级你的大茶壶炸炸\"",
+      "zh": "你没有足够的牙齿升级你的大茶壶炸炸"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_CommitPrefix",
+      "pc": "\"给我\"",
+      "zh": "给我"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_WeaponUpgrade_AfterUpgrade",
+      "pc": "\"更好的武器可以让你在仙境活下来. 时刻注意可以收集的牙齿! \"",
+      "zh": "更好的武器可以让你在仙境活下来. 时刻注意可以收集的牙齿!"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/LDN_INT_1_1",
+      "pc": "我对孩子们讲的故事和歌曲 <strange fruit> 风格类似. 她们画的画折射出我的内心世界.",
+      "zh": "我对孩子们讲的故事和歌曲《奇异之果》风格类似. 她们画的画折射出我的内心世界."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/LDN_INT_1_3",
+      "pc": "\"带插图的新闻\" 永远充斥着无休止的国内重伤案件和工业灾难. \"火柴厂大火, 六名少女失踪\" 难道就没有可以预知的事情了吗? 这个世界真是疯了.",
+      "zh": "《画报新闻》永远充斥着无休止的国内重伤案件和工业灾难. “火柴厂大火, 六名少女失踪” 难道就没有可以预知的事情了吗? 这个世界真是疯了."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/WND_PoI_2_8",
+      "pc": "\"乔那和鲸鱼\" 对于我来说永远是一个神圣的寓言故事. 现在我也不肯定. 我有自己的 \"鱼故事\" , 没什么特别的就是真实.",
+      "zh": "《约拿与鲸鱼》对于我来说永远是一个神圣的寓言故事. 现在我也不肯定. 我有自己的“鱼故事”, 没什么特别的就是真实."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_PastMattersText1",
+      "pc": "这是从威尔森的记录簿中提取的文字记录, M.D.\\n拉特利奇疯人院\\n11月5日, 1863年, 一场大火烧光了爱丽丝在牛津的家, 爱丽丝•利德尔也在这场事故中被严重烧伤, 这场大火夺去了她的父母, 还有她姐姐利兹的生命. 经过一年的护理, 她被严重烧伤的皮肤才逐渐痊愈. 她的亲人突遭横祸, 这对她的精神创伤很大. 这个孤儿的状态很不稳定, 一会昏迷, 一会却变得失控并且歇斯底里地, 这样的不稳定状周而复始的出现. 医生们认为她可能会对自己造成伤害, 所以决定将她绑起来, 具体绑要多久还要看情况. \\n1864年, 11月11日, 爱丽丝在拉特里奇做了第一次检查, 结果又聋又哑, 并对刺激没有反应. 她似乎对她的现况非常绝望, \"她简直半只脚已经踏入棺材了. \"要不是还年轻, 她一定马上了解了自己的生命, 然后被埋在臭名昭著的 Bedlam 公墓. 尽管她已经麻木且迟钝, 出奇的安静, 并表现出明显的痴呆, 我们还是给她定了一套治疗方案.\\n1865年的前6个月里, 我们为她做了当时能做的所有治疗—从打冷石膏到放血治疗, 但是毫无效果; 用了仍处于试验阶段的休克性治疗器械, 也没有用; 继而用了大剂量的鸦片酊, 还是没有用. 我们已经绝望了, 于是将她单独禁闭且捆绑起来, 进行感情剥夺治疗, 没收了她心爱的玩具兔, 并尝试取消了下午茶 - 但这毫无用处. 她还是没有任何反应! \\n她既不抗拒治疗, 也对治疗没有任何反应. 她完全忽略了我们的治疗, 她将自己完完全全的封闭了起来, 把整个世界排斥在外. 当我们刚刚确诊她已经疯了没多久, 她便陷入了昏迷状态。\\n她的精神虽然很虚弱, 她的身体却很健康. 我们还是心存希望 (但不意味着我们很乐观)她能够回归健康. 我们对她进行了合理的治疗, 但是很遗憾我们几乎看不到好转的迹象. 1873年秋, 经过了八年的阵发性睡眠后, 爱丽丝突然开始画画了. 她的第一幅画竟然是一只吓人的猫! \\n但随之而来的还有阵发性的愤怒和莫名的尖叫, 在表现完这些有可能是好转的迹象之后, 她还会歇斯里地的抽泣. 除此之外还伴有间歇性痉挛, 必须经常注射镇静剂. 有时很多医疗药物和化学制剂收效甚微. 所以她需要服用更多的药物, 甚至超过了医生建议的剂量. \\n",
+      "zh": "这是从威尔森的记录簿中提取的文字记录, M.D.\n拉特利奇疯人院\n\n11月5日, 1863年, 一场大火烧光了爱丽丝在牛津的家, 爱丽丝•利德尔也在这场事故中被严重烧伤, 这场大火夺去了她的父母, 还有她姐姐利兹的生命. 经过一年的护理, 她被严重烧伤的皮肤才逐渐痊愈. 她的亲人突遭横祸, 这对她的精神创伤很大. 这个孤儿的状态很不稳定, 一会昏迷, 一会却变得失控并且歇斯底里地, 这样的不稳定状周而复始的出现. 医生们认为她可能会对自己造成伤害, 所以决定将她绑起来, 具体绑要多久还要看情况.\n\n1864年, 11月11日, 爱丽丝在拉特里奇做了第一次检查, 结果又聋又哑, 并对刺激没有反应. 她似乎对她的现况非常绝望, \"她简直半只脚已经踏入棺材了. \"要不是还年轻, 她一定马上了解了自己的生命, 然后被埋在臭名昭著的 Bedlam 公墓. 尽管她已经麻木且迟钝, 出奇的安静, 并表现出明显的痴呆, 我们还是给她定了一套治疗方案.\n\n1865年的前6个月里, 我们为她做了当时能做的所有治疗—从打冷石膏到放血治疗, 但是毫无效果; 用了仍处于试验阶段的休克性治疗器械, 也没有用; 继而用了大剂量的鸦片酊, 还是没有用. 我们已经绝望了, 于是将她单独禁闭且捆绑起来, 进行感情剥夺治疗, 没收了她心爱的玩具兔, 并尝试取消了下午茶 - 但这毫无用处. 她还是没有任何反应!\n\n她既不抗拒治疗, 也对治疗没有任何反应. 她完全忽略了我们的治疗, 她将自己完完全全的封闭了起来, 把整个世界排斥在外. 当我们刚刚确诊她已经疯了没多久, 她便陷入了昏迷状态。\n\n她的精神虽然很虚弱, 她的身体却很健康. 我们还是心存希望 (但不意味着我们很乐观)她能够回归健康. 我们对她进行了合理的治疗, 但是很遗憾我们几乎看不到好转的迹象. 1873年秋, 经过了八年的阵发性睡眠后, 爱丽丝突然开始画画了. 她的第一幅画竟然是一只吓人的猫!\n\n但随之而来的还有阵发性的愤怒和莫名的尖叫, 在表现完这些有可能是好转的迹象之后, 她还会歇斯里地的抽泣. 除此之外还伴有间歇性痉挛, 必须经常注射镇静剂. 有时很多医疗药物和化学制剂收效甚微. 所以她需要服用更多的药物, 甚至超过了医生建议的剂量.\n\n"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_PastMattersText2",
+      "pc": "这年十一月末, 情况似乎好转了一些. 她开始小声的抱怨, 继而转为持续性的歇斯里地的尖叫, 但谢天谢地, 她终于有回应了 - 即便可能不太正常, 但她周围的人至少能听懂她在说些什么. 有一天, 当她被病房看守恶狠狠的骂了一顿之后 (院长那对愚蠢的侄子! ) , 爱丽丝悄无声息的摸到他们背后, 突然发起了狂暴的袭击, 直接干掉了这对双胞胎中的一个 (她用勺子当做小刀) , 另一个也像头死猪一样倒在地上, 血流如注. 随后, 她拿下了手腕上别着的备用武器! \\n幸运的是, 一个医生阻止了她可能对自己造成的致命伤害. 但是, 她又回到了以前的状态: 在几天的沉寂之中, 她有时会随手涂画几张奇异的景象和人物, 有时又随口吟出几句不知所云的小诗, 或者不停的说着胡话, 亦或是长时间陷入一种神经质般的紧张和恍惚当中, 再就是莫名其妙的咆哮和呻吟. 直到今年春天, 事情突然有了转机. 她开始说话了. \\n从文明的演讲到粗野的谩骂. 或者发表了她神秘的演讲, 出入于她错乱的, 强烈的, 疯狂的, 骇人的梦境当中. 但在她神志正常的时间里. 她开始变的自信了. 她自言自语的跟自己分担了一些失去亲人的痛苦. 她一遍又一遍地絮叨着脑海中那些奇异景象. 当然, 这些错觉对我们来说毫无真实性可言, 但是她的对话, 至少与这个世界建立了某种联系, 她不再完全排斥这个世界了, 无论如何, 这是一个不小的进步. \\n这听起来很令人信服，但她又时常与这个世界失去连接 (这对我来说毫无意义) 自顾自的说起仙境, 茶会, 蘑菇森林, 杰克爆弹, 蛇鲨, 恶魔骰子, 还有那个欺善怕恶的红桃皇后, 尽管如此, 这还是非常激动人心的. 她的情绪由沮丧忧郁转为凶残暴怒再到自信冷静, 这是个积极的转变. 但是一个 \"正常的\" 爱丽丝出现, 一个 \"治愈的\" 爱丽丝就会消失. 整个夏天到秋天. 她似乎都在幻觉和现实中摇摆不定. \\n到了十月份, 我病了. 我觉得我们能做的全为她做了. 经过了十年的治疗, 我们把她这个身体所能承受的的治疗给她做了个遍. 她后来还是显示出了紧张症的症状 - 但我们真的不知道为什么! \\n我之前以为是药物起效了: 但现在我很怀疑这个结论. 难道她发现她的玩具兔子有什么异样了吗?  事实上，这只兔子是我们买来补偿几年前没收的那只的. 我对你说过的吧？她对我的命令，指挥和请求无动于衷. 很大程度上来说，她被 \"治愈\" 了, 但是我相信还是是她自己治好了自己. \\n现在她多少有点稳定下来了, 虽然对于无尽的幻觉, 她已经由最初的恐惧转为现在的疲乏. 我禁不住院长的恳求, 尽管继续治疗不知道还有没有必要, 但继续把她关着又似乎是在浪费每个人的时间. \\n她无家可归, 也没有朋友可以投靠, 她只有一小笔遗产. 她在11月失望的离开了 Rutledge . 但她决心让自己的神志恢复正常. 护士发现她和彭比博士在一起, 爱丽丝被转到他这里进行护理, 在猎犬沟渠街道之家和不良少年之家. 我希望他们现在一切顺利.",
+      "zh": "这年十一月末, 情况似乎好转了一些. 她开始小声的抱怨, 继而转为持续性的歇斯里地的尖叫, 但谢天谢地, 她终于有回应了 - 即便可能不太正常, 但她周围的人至少能听懂她在说些什么. 有一天, 当她被病房看守恶狠狠的骂了一顿之后 (院长那对愚蠢的侄子! ) , 爱丽丝悄无声息的摸到他们背后, 突然发起了狂暴的袭击, 直接干掉了这对双胞胎中的一个 (她用勺子当做小刀) , 另一个也像头死猪一样倒在地上, 血流如注. 随后, 她拿下了手腕上别着的备用武器!\n\n幸运的是, 一个医生阻止了她可能对自己造成的致命伤害. 但是, 她又回到了以前的状态: 在几天的沉寂之中, 她有时会随手涂画几张奇异的景象和人物, 有时又随口吟出几句不知所云的小诗, 或者不停的说着胡话, 亦或是长时间陷入一种神经质般的紧张和恍惚当中, 再就是莫名其妙的咆哮和呻吟. 直到今年春天, 事情突然有了转机. 她开始说话了.\n\n从文明的演讲到粗野的谩骂. 或者发表了她神秘的演讲, 出入于她错乱的, 强烈的, 疯狂的, 骇人的梦境当中. 但在她神志正常的时间里. 她开始变的自信了. 她自言自语的跟自己分担了一些失去亲人的痛苦. 她一遍又一遍地絮叨着脑海中那些奇异景象. 当然, 这些错觉对我们来说毫无真实性可言, 但是她的对话, 至少与这个世界建立了某种联系, 她不再完全排斥这个世界了, 无论如何, 这是一个不小的进步.\n\n这听起来很令人信服，但她又时常与这个世界失去连接 (这对我来说毫无意义) 自顾自的说起仙境, 茶会, 蘑菇森林, 杰克爆弹, 蛇鲨, 恶魔骰子, 还有那个欺善怕恶的红桃皇后, 尽管如此, 这还是非常激动人心的. 她的情绪由沮丧忧郁转为凶残暴怒再到自信冷静, 这是个积极的转变. 但是一个 \"正常的\" 爱丽丝出现, 一个 \"治愈的\" 爱丽丝就会消失. 整个夏天到秋天. 她似乎都在幻觉和现实中摇摆不定.\n\n到了十月份, 我病了. 我觉得我们能做的全为她做了. 经过了十年的治疗, 我们把她这个身体所能承受的的治疗给她做了个遍. 她后来还是显示出了紧张症的症状 - 但我们真的不知道为什么!\n\n我之前以为是药物起效了: 但现在我很怀疑这个结论. 难道她发现她的玩具兔子有什么异样了吗?  事实上，这只兔子是我们买来补偿几年前没收的那只的. 我对你说过的吧？她对我的命令，指挥和请求无动于衷. 很大程度上来说，她被 \"治愈\" 了, 但是我相信还是是她自己治好了自己.\n\n现在她多少有点稳定下来了, 虽然对于无尽的幻觉, 她已经由最初的恐惧转为现在的疲乏. 我禁不住院长的恳求, 尽管继续治疗不知道还有没有必要, 但继续把她关着又似乎是在浪费每个人的时间.\n\n她无家可归, 也没有朋友可以投靠, 她只有一小笔遗产. 她在11月失望的离开了 Rutledge . 但她决心让自己的神志恢复正常. 护士发现她和彭比博士在一起, 爱丽丝被转到他这里进行护理, 在猎犬沟渠街道之家和不良少年之家. 我希望他们现在一切顺利."
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ChessPuzzle_MessageFailHeader",
+      "pc": "\"失败\"",
+      "zh": "失败"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ChessPuzzle_MessageFailContent",
+      "pc": "\"亲爱的. 再试一次吗? \"",
+      "zh": "亲爱的. 再试一次吗?"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ChessPuzzle_MessageSkipHeader",
+      "pc": "\"跳过谜题\"",
+      "zh": "跳过谜题"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ChessPuzzle_MessageSkipContent",
+      "pc": "\"想要跳过谜题吗? \"",
+      "zh": "想要跳过谜题吗?"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ChessPuzzle_MessageRestartHeader",
+      "pc": "\"重新开始\"",
+      "zh": "重新开始"
+    },
+    {
+      "id": "coalesced/GFxUI.int/Global/FlashUI_ChessPuzzle_MessageRestartContent",
+      "pc": "\"重新开始谜题? \"",
+      "zh": "重新开始谜题?"
+    },
+    {
+      "id": "coalesced/Subtitles.int/Subtitles/1_M_8_DrWilson_01",
+      "pc": "\"要么逃, 要么战\" 是一个永恒的选择题. 但 \"逃\" 通常仅意味着将战斗拖延到别的哪一天. 做出选择吧, 爱丽丝.",
+      "zh": "“要么逃, 要么战”是一个永恒的选择题. 但“逃”通常仅意味着将战斗拖延到别的哪一天. 做出选择吧, 爱丽丝."
+    }
+  ],
+  "variants": {
+    "Chapter 1": [
+      "章节 1",
+      "第 1 章",
+      "第 一 章"
+    ],
+    "Chapter 2": [
+      "章节 2",
+      "第 2 章",
+      "第 二 章"
+    ],
+    "Chapter 3": [
+      "章节 3",
+      "第 3 章",
+      "第 三 章"
+    ],
+    "Chapter 4": [
+      "章节 4",
+      "第 4 章",
+      "第 四 章"
+    ],
+    "Chapter 5": [
+      "章节 5",
+      "第 5 章",
+      "第 五 章"
+    ],
+    "Chapter 6": [
+      "章节 6",
+      "第 6 章",
+      "第 六 章"
+    ],
+    "Download Content": [
+      "下载内容",
+      "可下载内容"
+    ],
+    "The Dollhouse": [
+      "娃娃城",
+      "娃娃房"
+    ],
+    "Change Focused Target": [
+      "向右切换锁定",
+      "向左切换锁定"
+    ],
+    "Tundraful": [
+      "冰冷冻原",
+      "冰冷刺骨"
+    ],
+    "What is so delicate that when you say its name it is broken?": [
+      "当你说出它的名字时,它就被打破了.它是什么?",
+      "当你说出它的名字时它就碎了.它是什么?"
+    ],
+    "What always runs but never walks, often murmurs, never talks, has a bed but never sleeps, has a mouth but never eats?": [
+      "什么东西一直在跑步但从不行走, 经常低语, 但从不说话, 有一张床但从不睡觉, 有口却从不进食?",
+      "什么东西一直在跑步但从不行走, 经常低语, 但从不说话, 有一张床但从不睡觉, 有嘴巴却从不进食?"
+    ],
+    "The more you have of it, the less you see. What is it?": [
+      "你拥有得越多, 你看见得就越少. 是什么?",
+      "你拥有得越多, 你看见得就越少. 这是什么?"
+    ],
+    "Cannon Crab": [
+      "大炮蟹",
+      "火炮巨蟹"
+    ],
+    "Samurai Ink Wasp": [
+      "水墨武士恶蜂",
+      "水墨武士灵魂"
+    ],
+    "July 23": [
+      "7月 23日",
+      "7月23日"
+    ],
+    "Enter [style3]Aiming Mode[/style3] by pressing %CLICKRSICON%": [
+      "通过按下 %CLICKRSICON% 进入[style3]瞄准模式[/style3]",
+      "通过按下 %CLICKRSICON%进入 [style3]瞄准模式[/style3]"
+    ],
+    "Enter [style3]Hysteria[/style3] by pressing %CLICKLSICON%.": [
+      "要进入 [style3]歇斯底里模式[/style3] 你可以按下 %CLICKLSICON%.",
+      "要进入[style3]歇斯底里模式[/style3]你可以按下 %CLICKLSICON%."
+    ]
+  },
+  "exceptions": [
+    {
+      "stable_id": "voice/VO_Cat.3_5_E_1_Cat",
+      "source_packages": [
+        "CHAPTER3_W2_TREE_04_S_LOC_INT.XXX"
+      ],
+      "object_path": "VO_Cat.3_5_E_1_Cat",
+      "alignment": "manual",
+      "matched_pc_key": null,
+      "cues": [
+        {
+          "time": 0.0,
+          "en": "The grateful most often confer benefit to the source if their gratitude.",
+          "zh": "心怀感恩之人，往往最能回馈施恩之源。"
+        }
+      ],
+      "instances": [
+        {
+          "package": "CHAPTER3_W2_TREE_04_S_LOC_INT.XXX",
+          "export_index": 4,
+          "times": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "stable_id": "voice/VO_Cat.3_5_E_2_Cat",
+      "source_packages": [
+        "CHAPTER3_W2_TREE_04_S_LOC_INT.XXX"
+      ],
+      "object_path": "VO_Cat.3_5_E_2_Cat",
+      "alignment": "manual",
+      "matched_pc_key": null,
+      "cues": [
+        {
+          "time": 0.0,
+          "en": "Freedom is so precious to some that they pay for it with their lives.",
+          "zh": "对某些人而言，自由弥足珍贵，甚至不惜以生命为代价。"
+        }
+      ],
+      "instances": [
+        {
+          "package": "CHAPTER3_W2_TREE_04_S_LOC_INT.XXX",
+          "export_index": 5,
+          "times": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "stable_id": "voice/VO_OrigamiAnts.Ants_Chant_Group",
+      "source_packages": [
+        "CHAPTER3_W2_TREE_04_S_LOC_INT.XXX"
+      ],
+      "object_path": "VO_OrigamiAnts.Ants_Chant_Group",
+      "alignment": "fuzzy",
+      "matched_pc_key": "vo_origamiants.antchant_layer",
+      "cues": [
+        {
+          "time": 0.0,
+          "en": "Oh mighty Lepidoptera, oh sleeper in the mountain,",
+          "zh": "噢,伟大的蝴蝶,沉睡在山中."
+        },
+        {
+          "time": 3.0,
+          "en": "Many-legged lord of the lake and peak, divine benefactor, ",
+          "zh": "湖泊和山岳的多腿的主人,神圣的恩人,"
+        },
+        {
+          "time": 7.0,
+          "en": "Protector of the frog and tree, on your humble ants look kindly.",
+          "zh": "树丛和青蛙的保护者,请对你卑下的蚂蚁子民发发慈悲吧."
+        }
+      ],
+      "instances": [
+        {
+          "package": "CHAPTER3_W2_TREE_04_S_LOC_INT.XXX",
+          "export_index": 6,
+          "times": [
+            0.0,
+            3.0,
+            7.0
+          ]
+        }
+      ]
+    }
+  ],
+  "movie_refs": 1377,
+  "movie_keys": 361,
+  "int_records": 2346,
+  "dlc_counts": {
+    "ui_urc": 79,
+    "credits_urc": 207,
+    "dialog_tlk": 848
+  },
+  "dlc_unique_dialogue": 381,
+  "fuzzy_cues_identical": true,
+  "variant_locations": [
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chapter1",
+      "Chapter 1",
+      "第 一 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chapter2",
+      "Chapter 2",
+      "第 二 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chapter3",
+      "Chapter 3",
+      "第 三 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chapter4",
+      "Chapter 4",
+      "第 四 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chapter5",
+      "Chapter 5",
+      "第 五 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chapter6",
+      "Chapter 6",
+      "第 六 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_DLC_ComingSoon",
+      "Download Content",
+      "可下载内容"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_DLC_AvailableNow",
+      "Download Content",
+      "下载内容"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_TheDollhouse",
+      "The Dollhouse",
+      "娃娃城"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_SwitchLockedTargetLeft",
+      "Change Focused Target",
+      "向左切换锁定"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_SwitchLockedTargetRight",
+      "Change Focused Target",
+      "向右切换锁定"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter1_L1_P",
+      "Chapter 1",
+      "章节 1"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter1_W1_P",
+      "Chapter 1",
+      "章节 1"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter1_W2_P",
+      "Chapter 1",
+      "章节 1"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_L1_P",
+      "Chapter 2",
+      "章节 2"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_W1_P",
+      "Chapter 2",
+      "章节 2"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_W2_P",
+      "Chapter 2",
+      "章节 2"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_W3_P",
+      "Chapter 2",
+      "章节 2"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_L1_P",
+      "Chapter 3",
+      "章节 3"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_W1_P",
+      "Chapter 3",
+      "章节 3"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_W2_P",
+      "Chapter 3",
+      "章节 3"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_W3_P",
+      "Chapter 3",
+      "章节 3"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_L1_P",
+      "Chapter 4",
+      "章节 4"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_W1_P",
+      "Chapter 4",
+      "章节 4"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_W2_P",
+      "Chapter 4",
+      "章节 4"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_W3_P",
+      "Chapter 4",
+      "章节 4"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_L1_P",
+      "Chapter 5",
+      "章节 5"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_W1_P",
+      "Chapter 5",
+      "章节 5"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_W2_P",
+      "Chapter 5",
+      "章节 5"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_W3_P",
+      "Chapter 5",
+      "章节 5"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter6_P",
+      "Chapter 6",
+      "章节 6"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ChapterTitle_C2_L_Tundra",
+      "Tundraful",
+      "冰冷刺骨"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Riddle_q8",
+      "What is so delicate that when you say its name it is broken?",
+      "当你说出它的名字时,它就被打破了.它是什么?"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Riddle_q10",
+      "What always runs but never walks, often murmurs, never talks, has a bed but never sleeps, has a mouth but never eats?",
+      "什么东西一直在跑步但从不行走, 经常低语, 但从不说话, 有一张床但从不睡觉, 有口却从不进食?"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Riddle_q14",
+      "The more you have of it, the less you see. What is it?",
+      "你拥有得越多, 你看见得就越少. 这是什么?"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/AreaInt_Tundra",
+      "Tundraful",
+      "冰冷冻原"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/AreaInt_Doll",
+      "The Dollhouse",
+      "娃娃房"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/Eny_Crab",
+      "Cannon Crab",
+      "火炮巨蟹"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/Eny_Ink",
+      "Samurai Ink Wasp",
+      "水墨武士恶蜂"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Death_Ch1_W1_BottomRight_Date",
+      "July 23",
+      "7月23日"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Death_Ch4_W123_BottomRight_Date",
+      "July 23",
+      "7月 23日"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chalkboard_AimingSwitch_1",
+      "Enter [style3]Aiming Mode[/style3] by pressing %CLICKRSICON%",
+      "通过按下 %CLICKRSICON% 进入[style3]瞄准模式[/style3]"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chalkboard_AimingSwitch_1_ps3",
+      "Enter [style3]Aiming Mode[/style3] by pressing %CLICKRSICON%",
+      "通过按下 %CLICKRSICON%进入 [style3]瞄准模式[/style3]"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chalkboard_Hysteria_2",
+      "Enter [style3]Hysteria[/style3] by pressing %CLICKLSICON%.",
+      "要进入[style3]歇斯底里模式[/style3]你可以按下 %CLICKLSICON%."
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_Chalkboard_Hysteria_2_ps3",
+      "Enter [style3]Hysteria[/style3] by pressing %CLICKLSICON%.",
+      "要进入 [style3]歇斯底里模式[/style3] 你可以按下 %CLICKLSICON%."
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH1",
+      "Chapter 1",
+      "第 1 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH2",
+      "Chapter 2",
+      "第 2 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH3",
+      "Chapter 3",
+      "第 3 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH4",
+      "Chapter 4",
+      "第 4 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH5",
+      "Chapter 5",
+      "第 5 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH2CannonCrab",
+      "Cannon Crab",
+      "大炮蟹"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH3Ink",
+      "Samurai Ink Wasp",
+      "水墨武士灵魂"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TroublingVisionsCH1",
+      "Chapter 1",
+      "第 1 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TroublingVisionsCH2",
+      "Chapter 2",
+      "第 2 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TroublingVisionsCH3",
+      "Chapter 3",
+      "第 3 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TroublingVisionsCH4",
+      "Chapter 4",
+      "第 4 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TroublingVisionsCH5",
+      "Chapter 5",
+      "第 5 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TheatricalsCH1",
+      "Chapter 1",
+      "第 1 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TheatricalsCH2",
+      "Chapter 2",
+      "第 2 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TheatricalsCH3",
+      "Chapter 3",
+      "第 3 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TheatricalsCH4",
+      "Chapter 4",
+      "第 4 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TheatricalsCH5",
+      "Chapter 5",
+      "第 5 章"
+    ],
+    [
+      "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_TheatricalsCH6",
+      "Chapter 6",
+      "第 6 章"
+    ]
+  ]
+}

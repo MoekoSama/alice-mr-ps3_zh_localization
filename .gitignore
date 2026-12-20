@@ -1,0 +1,54 @@
+# OS & Python caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+tmp/
+*.log
+.env
+.env.local
+
+# Game dumps, intermediate workspaces & binary build artifacts
+work/*
+!work/reports/
+work/reports/*
+!work/reports/ps3_console_overrides.json
+
+patch_release/
+release_hen/
+
+# Extracted game image dumps (keep lightweight CSV manifests for re-import)
+outputs/extracted_images/
+outputs/pc_patch_images/
+outputs/user_exports/*
+!outputs/user_exports/DLC_UI_Images/
+outputs/user_exports/DLC_UI_Images/*
+!outputs/user_exports/DLC_UI_Images/manifest_dlc_ui.csv
+!outputs/user_exports/Main_Game_Manual_INT/
+outputs/user_exports/Main_Game_Manual_INT/*
+!outputs/user_exports/Main_Game_Manual_INT/manifest_manual.csv
+
+# Guardrail against accidentally committing raw console/game binaries or fonts
+*.iso
+*.ISO
+*.pkg
+*.PKG
+*.rap
+*.RAP
+*.rar
+*.zip
+*.7z
+*.xxx
+*.XXX
+*.upk
+*.UPK
+*.pk3
+*.self
+*.SELF
+*.elf
+*.ELF
+*.ttf
+*.otf
+*.bin
+*.BIN

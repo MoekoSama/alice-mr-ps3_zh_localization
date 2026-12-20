@@ -1,0 +1,224 @@
+[
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chapter1",
+    "en": "Chapter 1",
+    "original": "第 一 章",
+    "revised": "第 1 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chapter2",
+    "en": "Chapter 2",
+    "original": "第 二 章",
+    "revised": "第 2 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chapter3",
+    "en": "Chapter 3",
+    "original": "第 三 章",
+    "revised": "第 3 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chapter4",
+    "en": "Chapter 4",
+    "original": "第 四 章",
+    "revised": "第 4 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chapter5",
+    "en": "Chapter 5",
+    "original": "第 五 章",
+    "revised": "第 5 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chapter6",
+    "en": "Chapter 6",
+    "original": "第 六 章",
+    "revised": "第 6 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_DLC_ComingSoon",
+    "en": "Download Content",
+    "original": "可下载内容",
+    "revised": "下载内容"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter1_L1_P",
+    "en": "Chapter 1",
+    "original": "章节 1",
+    "revised": "第 1 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter1_W1_P",
+    "en": "Chapter 1",
+    "original": "章节 1",
+    "revised": "第 1 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter1_W2_P",
+    "en": "Chapter 1",
+    "original": "章节 1",
+    "revised": "第 1 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_L1_P",
+    "en": "Chapter 2",
+    "original": "章节 2",
+    "revised": "第 2 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_W1_P",
+    "en": "Chapter 2",
+    "original": "章节 2",
+    "revised": "第 2 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_W2_P",
+    "en": "Chapter 2",
+    "original": "章节 2",
+    "revised": "第 2 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter2_W3_P",
+    "en": "Chapter 2",
+    "original": "章节 2",
+    "revised": "第 2 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_L1_P",
+    "en": "Chapter 3",
+    "original": "章节 3",
+    "revised": "第 3 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_W1_P",
+    "en": "Chapter 3",
+    "original": "章节 3",
+    "revised": "第 3 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_W2_P",
+    "en": "Chapter 3",
+    "original": "章节 3",
+    "revised": "第 3 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter3_W3_P",
+    "en": "Chapter 3",
+    "original": "章节 3",
+    "revised": "第 3 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_L1_P",
+    "en": "Chapter 4",
+    "original": "章节 4",
+    "revised": "第 4 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_W1_P",
+    "en": "Chapter 4",
+    "original": "章节 4",
+    "revised": "第 4 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_W2_P",
+    "en": "Chapter 4",
+    "original": "章节 4",
+    "revised": "第 4 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter4_W3_P",
+    "en": "Chapter 4",
+    "original": "章节 4",
+    "revised": "第 4 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_L1_P",
+    "en": "Chapter 5",
+    "original": "章节 5",
+    "revised": "第 5 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_W1_P",
+    "en": "Chapter 5",
+    "original": "章节 5",
+    "revised": "第 5 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_W2_P",
+    "en": "Chapter 5",
+    "original": "章节 5",
+    "revised": "第 5 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter5_W3_P",
+    "en": "Chapter 5",
+    "original": "章节 5",
+    "revised": "第 5 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ObjTitle_Chapter6_P",
+    "en": "Chapter 6",
+    "original": "章节 6",
+    "revised": "第 6 章"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ChapterTitle_C2_L_Tundra",
+    "en": "Tundraful",
+    "original": "冰冷刺骨",
+    "revised": "冰冷冻原"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Riddle_q8",
+    "en": "What is so delicate that when you say its name it is broken?",
+    "original": "当你说出它的名字时,它就被打破了.它是什么?",
+    "revised": "当你说出它的名字时它就碎了.它是什么?"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Riddle_q10",
+    "en": "What always runs but never walks, often murmurs, never talks, has a bed but never sleeps, has a mouth but never eats?",
+    "original": "什么东西一直在跑步但从不行走, 经常低语, 但从不说话, 有一张床但从不睡觉, 有口却从不进食?",
+    "revised": "什么东西一直在跑步但从不行走, 经常低语, 但从不说话, 有一张床但从不睡觉, 有嘴巴却从不进食?"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Riddle_q14",
+    "en": "The more you have of it, the less you see. What is it?",
+    "original": "你拥有得越多, 你看见得就越少. 这是什么?",
+    "revised": "你拥有得越多, 你看见得就越少. 是什么?"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/AreaInt_Doll",
+    "en": "The Dollhouse",
+    "original": "娃娃房",
+    "revised": "娃娃城"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Death_Ch4_W123_BottomRight_Date",
+    "en": "July 23",
+    "original": "7月 23日",
+    "revised": "7月23日"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chalkboard_AimingSwitch_1",
+    "en": "Enter [style3]Aiming Mode[/style3] by pressing %CLICKRSICON%",
+    "original": "通过按下 %CLICKRSICON% 进入[style3]瞄准模式[/style3]",
+    "revised": "通过按下 %CLICKRSICON%进入 [style3]瞄准模式[/style3]"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_Chalkboard_Hysteria_2",
+    "en": "Enter [style3]Hysteria[/style3] by pressing %CLICKLSICON%.",
+    "original": "要进入[style3]歇斯底里模式[/style3]你可以按下 %CLICKLSICON%.",
+    "revised": "要进入 [style3]歇斯底里模式[/style3] 你可以按下 %CLICKLSICON%."
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH2CannonCrab",
+    "en": "Cannon Crab",
+    "original": "大炮蟹",
+    "revised": "火炮巨蟹"
+  },
+  {
+    "stable_id": "coalesced/GFxUI.int/Global/FlashUI_ExtraContent_FriendsandFoesCH3Ink",
+    "en": "Samurai Ink Wasp",
+    "original": "水墨武士灵魂",
+    "revised": "水墨武士恶蜂"
+  }
+]

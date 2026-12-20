@@ -1,0 +1,847 @@
+{
+  "core_terms": [
+    {
+      "category": "人物",
+      "en": "Alice Liddell",
+      "zh": "爱丽丝·利德尔",
+      "en_occurrences": 4,
+      "zh_occurrences": 1,
+      "note": "主角"
+    },
+    {
+      "category": "人物",
+      "en": "Dr. Angus Bumby",
+      "zh": "安格斯·彭比博士",
+      "en_occurrences": 2,
+      "zh_occurrences": 0,
+      "note": "孤儿院医生 / 反派（部分译文简作“彭比博士”）"
+    },
+    {
+      "category": "人物",
+      "en": "Cheshire Cat",
+      "zh": "柴郡猫",
+      "en_occurrences": 7,
+      "zh_occurrences": 9,
+      "note": "仙境向导"
+    },
+    {
+      "category": "人物",
+      "en": "Mad Hatter",
+      "zh": "疯狂帽商 / 疯帽匠",
+      "en_occurrences": 4,
+      "zh_occurrences": 4,
+      "note": "第一章核心角色（蒹葭多译“疯狂帽商”）"
+    },
+    {
+      "category": "人物",
+      "en": "March Hare",
+      "zh": "三月兔",
+      "en_occurrences": 2,
+      "zh_occurrences": 4,
+      "note": "帽商的机械仇敌"
+    },
+    {
+      "category": "人物",
+      "en": "Dormouse",
+      "zh": "睡鼠",
+      "en_occurrences": 1,
+      "zh_occurrences": 3,
+      "note": "与三月兔同伙"
+    },
+    {
+      "category": "人物",
+      "en": "Carpenter",
+      "zh": "木匠",
+      "en_occurrences": 19,
+      "zh_occurrences": 18,
+      "note": "第二章核心角色"
+    },
+    {
+      "category": "人物",
+      "en": "Walrus",
+      "zh": "海象",
+      "en_occurrences": 4,
+      "zh_occurrences": 4,
+      "note": "第二章角色"
+    },
+    {
+      "category": "人物",
+      "en": "Mock Turtle",
+      "zh": "假海龟",
+      "en_occurrences": 6,
+      "zh_occurrences": 0,
+      "note": "第二章船长"
+    },
+    {
+      "category": "人物",
+      "en": "Caterpillar",
+      "zh": "毛毛虫",
+      "en_occurrences": 15,
+      "zh_occurrences": 14,
+      "note": "第三章智者"
+    },
+    {
+      "category": "人物",
+      "en": "Queen of Hearts / Red Queen",
+      "zh": "红桃皇后 / 红皇后",
+      "en_occurrences": 4,
+      "zh_occurrences": 3,
+      "note": "第四章核心角色"
+    },
+    {
+      "category": "人物",
+      "en": "White Rabbit",
+      "zh": "白兔",
+      "en_occurrences": 1,
+      "zh_occurrences": 1,
+      "note": "仙境引导者"
+    },
+    {
+      "category": "人物",
+      "en": "White King",
+      "zh": "白王",
+      "en_occurrences": 2,
+      "zh_occurrences": 0,
+      "note": "第四章国际象棋棋子"
+    },
+    {
+      "category": "人物",
+      "en": "Duchess",
+      "zh": "公爵夫人",
+      "en_occurrences": 4,
+      "zh_occurrences": 4,
+      "note": "第一章角色"
+    },
+    {
+      "category": "人物",
+      "en": "Executioner",
+      "zh": "刽子手",
+      "en_occurrences": 7,
+      "zh_occurrences": 7,
+      "note": "第四章追击 Boss"
+    },
+    {
+      "category": "人物",
+      "en": "Dollmaker",
+      "zh": "玩偶制造者",
+      "en_occurrences": 6,
+      "zh_occurrences": 0,
+      "note": "第五章核心反派（彭比博士的仙境化身）"
+    },
+    {
+      "category": "人物",
+      "en": "Lizzie Liddell",
+      "zh": "利兹 / 莉齐",
+      "en_occurrences": 0,
+      "zh_occurrences": 14,
+      "note": "爱丽丝的姐姐（蒹葭译“利兹”）"
+    },
+    {
+      "category": "人物",
+      "en": "Pris Witless (Nurse Witless)",
+      "zh": "维特莱斯护士 / 普莉丝",
+      "en_occurrences": 5,
+      "zh_occurrences": 0,
+      "note": "疯人院旧识"
+    },
+    {
+      "category": "人物",
+      "en": "Dr. Hieronymous Q. Wilson",
+      "zh": "威尔森博士",
+      "en_occurrences": 0,
+      "zh_occurrences": 4,
+      "note": "拉特利奇疯人院主治医生"
+    },
+    {
+      "category": "人物",
+      "en": "Nanny",
+      "zh": "保姆",
+      "en_occurrences": 11,
+      "zh_occurrences": 2,
+      "note": "爱丽丝童年保姆"
+    },
+    {
+      "category": "人物",
+      "en": "Radcliffe",
+      "zh": "拉德克利夫",
+      "en_occurrences": 17,
+      "zh_occurrences": 0,
+      "note": "伦敦律师"
+    },
+    {
+      "category": "人物",
+      "en": "Wilton J. Radcliffe",
+      "zh": "威尔顿·J·拉德克利夫",
+      "en_occurrences": 1,
+      "zh_occurrences": 0,
+      "note": "律师全名"
+    },
+    {
+      "category": "武器与道具",
+      "en": "Vorpal Blade",
+      "zh": "掉脑袋切切 / 斩首剑",
+      "en_occurrences": 16,
+      "zh_occurrences": 16,
+      "note": "基础近战武器（蒹葭特色译名“掉脑袋切切”，可按需统一）"
+    },
+    {
+      "category": "武器与道具",
+      "en": "Pepper Grinder",
+      "zh": "黑胡椒射射 / 胡椒研磨器",
+      "en_occurrences": 18,
+      "zh_occurrences": 18,
+      "note": "远程连射武器（蒹葭译“黑胡椒射射”）"
+    },
+    {
+      "category": "武器与道具",
+      "en": "Hobby Horse",
+      "zh": "小独角锤锤 / 木马锤",
+      "en_occurrences": 18,
+      "zh_occurrences": 18,
+      "note": "重型破防武器（蒹葭译“小独角锤锤”）"
+    },
+    {
+      "category": "武器与道具",
+      "en": "Teapot Cannon",
+      "zh": "大茶壶炸炸 / 茶壶炮",
+      "en_occurrences": 23,
+      "zh_occurrences": 24,
+      "note": "范围榴弹武器（蒹葭译“大茶壶炸炸”）"
+    },
+    {
+      "category": "武器与道具",
+      "en": "Clockwork Bomb",
+      "zh": "发条炸弹",
+      "en_occurrences": 12,
+      "zh_occurrences": 0,
+      "note": "定时/遥控诱饵炸弹"
+    },
+    {
+      "category": "武器与道具",
+      "en": "Umbrella",
+      "zh": "雨伞",
+      "en_occurrences": 9,
+      "zh_occurrences": 9,
+      "note": "锁定格挡与弹反道具"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Wonderland",
+      "zh": "仙境",
+      "en_occurrences": 34,
+      "zh_occurrences": 33,
+      "note": "爱丽丝的精神世界"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Hysteria",
+      "zh": "歇斯底里模式",
+      "en_occurrences": 17,
+      "zh_occurrences": 17,
+      "note": "低血量触发的无敌狂暴状态"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Shrink Sense",
+      "zh": "缩小感知 / 缩小视野",
+      "en_occurrences": 6,
+      "zh_occurrences": 0,
+      "note": "缩小后显现隐藏路径与线索的能力"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Teeth",
+      "zh": "牙齿",
+      "en_occurrences": 18,
+      "zh_occurrences": 20,
+      "note": "武器升级货币（俗称“珍珠白”）"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Memories",
+      "zh": "回忆",
+      "en_occurrences": 13,
+      "zh_occurrences": 6,
+      "note": "收集品，拼凑火灾真相"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Bottles",
+      "zh": "瓶子",
+      "en_occurrences": 7,
+      "zh_occurrences": 14,
+      "note": "收集品，解锁概念原画"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Snout / Pig Snout",
+      "zh": "猪鼻子",
+      "en_occurrences": 16,
+      "zh_occurrences": 16,
+      "note": "用黑胡椒射射触发的隐藏机关"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Radula Room",
+      "zh": "拉杜拉房间 / 试炼房间",
+      "en_occurrences": 1,
+      "zh_occurrences": 0,
+      "note": "隐藏挑战房间，奖励玫瑰花瓣"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Rose / Rose Paint",
+      "zh": "玫瑰 / 玫瑰血量",
+      "en_occurrences": 11,
+      "zh_occurrences": 9,
+      "note": "生命值上限与回复道具"
+    },
+    {
+      "category": "系统与收集品",
+      "en": "Infernal Train",
+      "zh": "地狱列车",
+      "en_occurrences": 6,
+      "zh_occurrences": 4,
+      "note": "贯穿全作的腐化源头"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Houndsditch Home for Wayward Youth",
+      "zh": "猎犬沟渠不良少年之家",
+      "en_occurrences": 0,
+      "zh_occurrences": 0,
+      "note": "伦敦孤儿院"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Rutledge Asylum",
+      "zh": "拉特利奇疯人院",
+      "en_occurrences": 7,
+      "zh_occurrences": 5,
+      "note": "1 代与过往病例发生地"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Vale of Tears",
+      "zh": "泪之谷",
+      "en_occurrences": 3,
+      "zh_occurrences": 0,
+      "note": "第一章起始区域"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Hatter's Domain",
+      "zh": "帽商的领域",
+      "en_occurrences": 3,
+      "zh_occurrences": 0,
+      "note": "第一章主场景"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Deluded Depths",
+      "zh": "妄想深渊 / 迷惑深海",
+      "en_occurrences": 2,
+      "zh_occurrences": 0,
+      "note": "第二章主场景"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Oriental Grove",
+      "zh": "东方树林",
+      "en_occurrences": 1,
+      "zh_occurrences": 1,
+      "note": "第三章主场景"
+    },
+    {
+      "category": "章节与场景",
+      "en": "Queensland",
+      "zh": "红桃王国 / 皇后领地",
+      "en_occurrences": 2,
+      "zh_occurrences": 0,
+      "note": "第四章主场景"
+    },
+    {
+      "category": "章节与场景",
+      "en": "The Dollhouse",
+      "zh": "玩偶屋",
+      "en_occurrences": 2,
+      "zh_occurrences": 0,
+      "note": "第五章主场景"
+    },
+    {
+      "category": "章节与场景",
+      "en": "London",
+      "zh": "伦敦",
+      "en_occurrences": 6,
+      "zh_occurrences": 9,
+      "note": "现实世界章节"
+    },
+    {
+      "category": "敌人",
+      "en": "Insidious Ruin",
+      "zh": "阴险遗迹 / 阴险废墟",
+      "en_occurrences": 7,
+      "zh_occurrences": 0,
+      "note": "油污怪基础敌人"
+    },
+    {
+      "category": "敌人",
+      "en": "Menacing Ruin",
+      "zh": "凶恶遗迹",
+      "en_occurrences": 8,
+      "zh_occurrences": 0,
+      "note": "中型油污怪"
+    },
+    {
+      "category": "敌人",
+      "en": "Colossal Ruin",
+      "zh": "巨型遗迹",
+      "en_occurrences": 7,
+      "zh_occurrences": 0,
+      "note": "大型三头油污怪"
+    },
+    {
+      "category": "敌人",
+      "en": "Bolterfly",
+      "zh": "螺栓蝇 / 飞蝇",
+      "en_occurrences": 5,
+      "zh_occurrences": 0,
+      "note": "飞行小怪"
+    },
+    {
+      "category": "敌人",
+      "en": "Eyepot",
+      "zh": "茶壶怪",
+      "en_occurrences": 4,
+      "zh_occurrences": 0,
+      "note": "第一章远程敌人"
+    },
+    {
+      "category": "敌人",
+      "en": "Madcap",
+      "zh": "疯帽怪",
+      "en_occurrences": 6,
+      "zh_occurrences": 0,
+      "note": "第一章小型近战敌人"
+    },
+    {
+      "category": "敌人",
+      "en": "Card Guard",
+      "zh": "扑克守卫",
+      "en_occurrences": 9,
+      "zh_occurrences": 0,
+      "note": "第四章纸牌士兵"
+    },
+    {
+      "category": "敌人",
+      "en": "Wasp",
+      "zh": "黄蜂 / 折纸黄蜂",
+      "en_occurrences": 21,
+      "zh_occurrences": 4,
+      "note": "第三章敌人"
+    },
+    {
+      "category": "敌人",
+      "en": "Bitch Baby",
+      "zh": "恶婴 / 玩偶怪",
+      "en_occurrences": 3,
+      "zh_occurrences": 0,
+      "note": "第五章玩偶敌人"
+    },
+    {
+      "category": "主机与界面术语",
+      "en": "Aiming Mode",
+      "zh": "瞄准模式",
+      "en_occurrences": 12,
+      "zh_occurrences": 12,
+      "note": "PS3 右摇杆按下触发"
+    },
+    {
+      "category": "主机与界面术语",
+      "en": "Focus / Lock-on",
+      "zh": "锁定",
+      "en_occurrences": 17,
+      "zh_occurrences": 14,
+      "note": "战斗视角锁定"
+    },
+    {
+      "category": "主机与界面术语",
+      "en": "Block",
+      "zh": "格挡",
+      "en_occurrences": 19,
+      "zh_occurrences": 10,
+      "note": "锁定状态下按雨伞格挡键"
+    },
+    {
+      "category": "主机与界面术语",
+      "en": "Dodge / Dash",
+      "zh": "闪避",
+      "en_occurrences": 12,
+      "zh_occurrences": 6,
+      "note": "蝴蝶瞬移闪避"
+    },
+    {
+      "category": "主机与界面术语",
+      "en": "Checkpoint",
+      "zh": "检查点",
+      "en_occurrences": 3,
+      "zh_occurrences": 3,
+      "note": "PS3 自动存档节点"
+    },
+    {
+      "category": "主机与界面术语",
+      "en": "Press (PS3) vs Click (PC)",
+      "zh": "按下",
+      "en_occurrences": 54,
+      "zh_occurrences": 51,
+      "note": "PS3 统一译作“按下”，禁止出现 PC 残留“Click / 鼠标 / 按下 A”"
+    }
+  ],
+  "gfxui_named_entities": [
+    {
+      "key": "FlashUI_Chapter1",
+      "en": "Chapter 1",
+      "zh": "第 一 章"
+    },
+    {
+      "key": "FlashUI_Chapter2",
+      "en": "Chapter 2",
+      "zh": "第 二 章"
+    },
+    {
+      "key": "FlashUI_Chapter3",
+      "en": "Chapter 3",
+      "zh": "第 三 章"
+    },
+    {
+      "key": "FlashUI_Chapter4",
+      "en": "Chapter 4",
+      "zh": "第 四 章"
+    },
+    {
+      "key": "FlashUI_Chapter5",
+      "en": "Chapter 5",
+      "zh": "第 五 章"
+    },
+    {
+      "key": "FlashUI_Chapter6",
+      "en": "Chapter 6",
+      "zh": "第 六 章"
+    },
+    {
+      "key": "FlashUI_ChapterSelect",
+      "en": "Chapter Select",
+      "zh": "章节选择"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_L_DocHouse",
+      "en": "Houndsditch Home",
+      "zh": "猎犬沟渠街道之家"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_L_Market",
+      "en": "Whitechapel Market",
+      "zh": "白教堂市场"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_L_RoofTop",
+      "en": "The Vale of Tears",
+      "zh": "泪水谷"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_AssEntry",
+      "en": "Assemblage (or Destruction)",
+      "zh": "聚会 (或毁灭)"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_Crank",
+      "en": "Cranking Up & Pressing Down",
+      "zh": "摇摆 & 趴下"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_Gate",
+      "en": "Hatter's Gate",
+      "zh": "帽商大门"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_Hub",
+      "en": "About Face",
+      "zh": "向后转"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_Junk",
+      "en": "The Crockery",
+      "zh": "陶器"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_Smelt",
+      "en": "Smelling and Regurgitating",
+      "zh": "恶心的反刍"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_Tea",
+      "en": "Always Elevenses",
+      "zh": "永远是午前茶"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C1_W_VOTSnail",
+      "en": "Slug with a Shell",
+      "zh": "合金弹头"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_L_Docks",
+      "en": "Billingsgate",
+      "zh": "伦敦鱼市场"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_L_Tundra",
+      "en": "Tundraful",
+      "zh": "冰冷刺骨"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_2DBoat",
+      "en": "HMS Gryphon",
+      "zh": "狮鹫"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Coral",
+      "en": "Choral Coral",
+      "zh": "合唱珊瑚"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Crash",
+      "en": "Naval Disaster",
+      "zh": "海上灾难"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Grave",
+      "en": "Lost Souls Locker",
+      "zh": "迷失之魂的衣柜"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Kelp",
+      "en": "Oyster Garden: Beds Available",
+      "zh": "牡蛎花园"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Octopus",
+      "en": "Inky Veil",
+      "zh": "墨水面罩"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Slide",
+      "en": "Sliding toward Oblivion",
+      "zh": "进入炼狱"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Town1",
+      "en": "Barrelbottom",
+      "zh": "桶底"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C2_W_Town3",
+      "en": "Barrelbottom Revisited",
+      "zh": "重访桶底"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_L_Ride",
+      "en": "Threadneedle Street",
+      "zh": "线头大街"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_L_VOD",
+      "en": "Vale of Doom",
+      "zh": "毁灭之谷"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Ants",
+      "en": "Scorched Earth",
+      "zh": "焚烧大地"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Boss",
+      "en": "Peak Temple",
+      "zh": "山巅寺庙"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Hive",
+      "en": "Hellish Hive",
+      "zh": "地狱巢穴"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Peak",
+      "en": "West Peak Prison Village",
+      "zh": "西点监狱村"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Shadow1",
+      "en": "Scroll of Happy Times",
+      "zh": "欢乐卷轴"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Shadow2",
+      "en": "Scroll of Dark Skies",
+      "zh": "黑暗卷轴"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Shadow3",
+      "en": "Scroll of Destiny",
+      "zh": "命运卷轴"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Shelf",
+      "en": "Monastery Shelf Valley",
+      "zh": "修道院河谷"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C3_W_Tree",
+      "en": "Trunk",
+      "zh": "树干"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_L_Jail",
+      "en": "Bow-Street Lock-Up",
+      "zh": "弓街拘留所"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_L_Sky",
+      "en": "Cardbridge",
+      "zh": "桥牌世界"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_W_East",
+      "en": "Least Wing",
+      "zh": "李斯特韦恩"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_W_Giant",
+      "en": "Harder they Fall",
+      "zh": "重重摔落"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_W_Maze",
+      "en": "Labyrinthine Revenge",
+      "zh": "迷宫的复仇"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_W_Queen",
+      "en": "Dark of Heartness",
+      "zh": "无情的黑暗"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_W_West1",
+      "en": "Waste Wing Part 1",
+      "zh": "伟斯特韦恩 第 1 部分"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C4_W_West2",
+      "en": "Waste Wing Part 2",
+      "zh": "伟斯特韦恩 第 2 部分"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_L_Asylum",
+      "en": "Rutledge Asylum",
+      "zh": "拉特利奇疯人院"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_L_Hyde",
+      "en": "Hide Park",
+      "zh": "海德公园"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_BoysLow",
+      "en": "Dolltown Cellars",
+      "zh": "娃娃城地下室"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_BoysUp",
+      "en": "Frogs Way",
+      "zh": "青蛙小道"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_DollMaker",
+      "en": "Dollmaker's Workshop",
+      "zh": "娃娃商的工坊"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_Dollboy",
+      "en": "Dollgirl's Pursuit",
+      "zh": "邪恶女娃的追赶"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_Fort1",
+      "en": "Fort Resistance",
+      "zh": "顽强抵抗"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_Fort2",
+      "en": "Fort Resistance Delivered",
+      "zh": "拼死抵抗"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_Head1",
+      "en": "Off With Her Head Part 1",
+      "zh": "人头落地 第 1 部分"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_Head2",
+      "en": "Off With Her Head Part 2",
+      "zh": "人头落地 第 2 部分"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C5_W_Train",
+      "en": "Looking Glass Railway Station",
+      "zh": "望草火车站"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C6_L_Street",
+      "en": "Whitechapel",
+      "zh": "白教堂"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C6_W_Boss1",
+      "en": "Dollmaker Part 1",
+      "zh": "娃娃商第 1 部分"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C6_W_Boss2",
+      "en": "Dollmaker Part 2",
+      "zh": "娃娃商第 2 部分"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C6_W_End",
+      "en": "The End",
+      "zh": "结局"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_C6_W_Train",
+      "en": "Infernal Train Carriage",
+      "zh": "地狱马车"
+    },
+    {
+      "key": "FlashUI_ChapterTitle_Chapter_Select",
+      "en": "Chapter select",
+      "zh": "选择章节"
+    },
+    {
+      "key": "FlashUI_ChaptersComplete",
+      "en": "Chapters Complete",
+      "zh": "章节完成"
+    },
+    {
+      "key": "FlashUI_DifficultyHint_ps3",
+      "en": "Warning: Changing the difficulty could impact your progress on certain Trophies!",
+      "zh": "警告: 更改难度会影响你获得某些奖杯!"
+    },
+    {
+      "key": "FlashUI_DifficultyHint_xbox",
+      "en": "Warning: Changing the difficulty could impact your progress on certain Achievements!",
+      "zh": "警告: 更改难度会影响你获得某些成就!"
+    },
+    {
+      "key": "FlashUI_Dress",
+      "en": "Dress",
+      "zh": "服装"
+    }
+  ]
+}
